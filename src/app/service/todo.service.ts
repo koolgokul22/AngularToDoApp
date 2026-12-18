@@ -48,11 +48,11 @@ export class TodoService {
    deleteTodo(todo: Todo){     
 
     const indexOfTodo = this.todos.findIndex(
-      (currentObj) => {
-        currentObj.id === todo.id;
-      }
+      (currentObj) => currentObj.id === todo.id
     )
-    this.todos.splice(indexOfTodo,1);
+    if (indexOfTodo !== -1) {
+      this.todos.splice(indexOfTodo,1);
+    }
 
    }
 }
