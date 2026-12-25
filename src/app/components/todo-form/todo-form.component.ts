@@ -27,7 +27,7 @@ export class TodoFormComponent implements OnInit {
     }
 
     this.todoService.addTodo(newTodo);
-    this.todoTitle = " ";
+    this.todoTitle = "";
   }
 
 }
