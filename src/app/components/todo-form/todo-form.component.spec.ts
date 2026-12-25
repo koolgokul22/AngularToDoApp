@@ -39,6 +39,13 @@ describe('TodoFormComponent', () => {
     expect(added.id).toBeTruthy();
   });
 
+  it('empties the input after adding a task', () => {
+    component.todoTitle = 'buy milk';
+    component.addTodo();
+
+    expect(component.todoTitle).toBe('');
+  });
+
   it('gives each new task its own id', () => {
     component.todoTitle = 'one';
     component.addTodo();
